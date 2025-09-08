@@ -1,0 +1,15 @@
+{
+  "ignition": {
+    "version": "3.5.0"
+  },
+  "passwd": {
+    "users": [
+      {
+        "name": "desal",
+        "sshAuthorizedKeys": [
+          "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCvIvtBJINE4ScrkXDmvAYRaH7/dFgZDx6UdeqrTQ2C8B4E1zuA5kzLgHYRXCdO429vRDSkJOBnAlK6YO9+x4Uzm0nA9oqBjwNGtwz0ytrazRKRRUjEmfyLOpMTddnQtLLEtw3mlwARWeYqAqkpovQYrvq7bsioZG/vHfUhin65zUHOF1dtnoe2rbAnQyRB7qr7EB35t2othjsPhoBF6LwlOEHytu/UaOtLYzheOsdOCeyQbijEkPvs8igb/AZwik+pFzwRxvc+NkoB7DopUIupCcEzvq23A0YRtd1smeAiUfXBlWvBXEDPBbYw945VR+hsh+nh17Lgg9c8/UZROAuFVcqO907cGUHWrI9kQ8NOROGUl0HIvT/SJmvnbLXHkEhmNLi5ZDBYmxlx7OszRt+ZoBE844ig+pNouYcr5I53hA6UcZgaYlLEI3f59FD4i+HH7/797JMHHjnmWSh43+JTQpJMUhMgqJlC4bXKUkIUZ5eOa8ng4gXFxuaQXOZYTr8= soeren@LinusBook.local"
+        ]
+      }
+    ]
+  }
+}
